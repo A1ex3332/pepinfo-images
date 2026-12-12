@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>@pepinfo07 · links</title>
+<meta name="description" content="Free sourced peptide research guide, COA checklist and the lab-tested shop @pepinfo07 links to. Research use only, 21+. Affiliate links.">
+<meta name="robots" content="noindex">
+<style>
+:root{--bg:#0a0c0f;--panel:#12161b;--line:#1f2730;--text:#f2f5f7;--muted:#9aa7b2;--cyan:#33e1ff}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:480px;margin:0 auto;padding:22px 16px 44px}
+header{text-align:center;margin-bottom:16px}
+h1{font-size:24px;margin:0 0 4px}
+.tag{color:var(--muted);margin:0}
+.note{font-size:12px;color:var(--muted);border:1px solid var(--line);border-radius:8px;padding:8px 10px;margin:0 0 16px;text-align:center}
+a.btn{display:block;text-decoration:none;border-radius:14px;padding:15px 16px;margin-bottom:10px;border:1px solid var(--line);background:var(--panel);color:var(--text)}
+a.btn b{display:block;font-size:17px}
+a.btn span{display:block;color:var(--muted);font-size:14px}
+a.btn.main{background:var(--cyan);border-color:var(--cyan);color:#001318}
+a.btn.main span{color:#00303a}
+.code{display:flex;gap:8px;align-items:center;justify-content:center;flex-wrap:wrap;margin:2px 0 14px;font-size:14px;color:var(--muted)}
+.code button{font:700 15px ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--text);background:var(--panel);border:1px dashed var(--cyan);border-radius:8px;padding:6px 12px;cursor:pointer}
+h2{font-size:15px;margin:22px 0 8px;color:var(--muted);text-transform:uppercase;letter-spacing:.06em}
+ol{margin:0;padding-left:20px;color:var(--muted);font-size:15px}
+footer{margin-top:24px;font-size:12px;color:var(--muted);text-align:center}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>@pepinfo07</h1>
+<p class="tag">Weird molecules in your body, explained. Sources in every post.</p>
+</header>
+
+<p class="note">#ad · Research use only. Not for human consumption. 21+.<br>I earn a commission if you use it (code INFO30 or INFO40). Education only, not medical advice.</p>
+
+<a class="btn main" href="https://voidresearch.shop/?ref=INFO15" rel="sponsored noopener"><b>Shop Void Research</b><span>The lab-tested shop I link to</span></a>
+<div class="code">Code at checkout <button type="button" data-code="INFO30">INFO30</button> <button type="button" data-code="INFO40">INFO40</button></div>
+<p class="note" style="margin-top:-6px">Enter INFO30 at checkout. INFO40 = 40% off orders of $200 or more. Check the product page for today's offer.</p>
+
+<a class="btn" href="https://voidresearch.shop/coa?ref=INFO15" rel="sponsored noopener"><b>See Void's lab reports (COAs)</b><span>Third-party test reports for each product</span></a>
+<a class="btn" href="guide/"><b>Free sourced research guide</b><span>Every finding labelled cells, animals or people, with the study link</span></a>
+<a class="btn" href="coa/"><b>COA checklist</b><span>8 things to check on any lab report before you trust it</span></a>
+<a class="btn" href="https://www.instagram.com/pepinfo07/" rel="noopener"><b>Back to @pepinfo07</b><span>New weird-molecule fact every day</span></a>
+
+<h2>How the code works</h2>
+<ol>
+<li>Tap <b>Shop Void Research</b> above.</li>
+<li>Pick a product and check its COA.</li>
+<li>Enter <b>INFO30</b> at checkout (tap the code to copy it).</li>
+</ol>
+
+<footer>Products are sold for laboratory research use only, not for human or animal use. Nothing here tells you how to use any product. Prices and offers are set by the shop and can change.</footer>
+</main>
+<script>
+document.querySelectorAll('.code button').forEach(function(b){
+  b.addEventListener('click',function(){
+    var t=b.dataset.code;
+    try{navigator.clipboard.writeText(t).then(function(){b.textContent='Copied';setTimeout(function(){b.textContent=t},1200)})}catch(e){}
+  });
+});
+</script>
+</body>
+</html>
